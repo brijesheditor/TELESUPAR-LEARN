@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080d18">
+  <title>TELESUPAR LEARN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" id="homeBtn"><span class="brand-mark">TL</span><span>TELESUPAR <b>LEARN</b></span></a>
+    <span class="top-tag">LEARN • GROW • SUCCEED</span>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR LEARNING SPACE</span>
+        <h1>Learn something<br><em>great today.</em></h1>
+        <p>Explore batches, study subjects and continue chapter by chapter.</p>
+      </div>
+      <div class="hero-art"><div class="orb">✦</div><div class="book">▤</div></div>
+    </section>
+
+    <nav class="crumb" id="crumb"><button data-home>Home</button></nav>
+
+    <section class="section-head">
+      <div><span class="eyebrow" id="sectionEyebrow">START LEARNING</span><h2 id="sectionTitle">All Batches</h2></div>
+      <span class="count" id="count"></span>
+    </section>
+
+    <div class="search-wrap" id="searchWrap">
+      <span>⌕</span><input id="searchInput" type="search" placeholder="Search batches..." autocomplete="off">
+    </div>
+
+    <div id="status" class="status">Loading batches...</div>
+    <div id="contentGrid" class="grid"></div>
+    <div id="contentList" class="list hidden"></div>
+  </main>
+  <footer>© <span id="year"></span> TELESUPAR LEARN <span>Independent learning platform</span></footer>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
